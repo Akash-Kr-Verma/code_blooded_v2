@@ -1,0 +1,22 @@
+{
+  "name": "code_blooded",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "client": "npm run dev --prefix frontend",
+    "wallet": "npm start --prefix wallet-backend",
+    "worker": "npm start --prefix blockchain-worker",
+    "start": "concurrently \"npm run client\" \"npm run wallet\" \"npm run worker\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CR-cloud84/code_blooded.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
